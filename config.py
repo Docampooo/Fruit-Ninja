@@ -1,0 +1,37 @@
+import pygame
+import os
+
+# --- CONFIGURACIÓN DE PANTALLA ---
+ANCHO = 800
+ALTO = 600
+FPS = 60
+
+# --- DIFICULTAD Y TIEMPOS ---
+FRECUENCIA_FRUTAS = 0.04
+FRECUENCIA_BOMBAS_INICIAL = 0.01
+ESPERA_INICIAL = 3000
+
+# --- ESTÉTICA Y JUGABILIDAD ---
+MAX_PUNTOS_RASTRO = 7
+RADIO_FRUTA = 50
+RADIO_BOMBA = 60
+DISTANCIA_CORTE = RADIO_FRUTA + 15
+VIDAS_INICIALES = 3
+
+# --- COLORES (RGB) ---
+COLOR_J1 = (0, 255, 255)    # Cian
+COLOR_J2 = (255, 255, 0)    # Amarillo
+COLOR_TEXTO = (255, 255, 255)
+COLOR_VIDA_ON = (255, 0, 0)
+COLOR_VIDA_OFF = (80, 80, 80)
+
+# --- RUTAS DE ARCHIVOS ---
+R_IMG = "img"
+R_SONIDOS = "sonidos"
+
+# --- ARCHIVOS DE IMAGEN ---
+NOMBRES_FRUTAS = ["manzana.png", "piña.png", "platano.png", "pomelo.png", "sandia.png", "uva.png"]
+
+# --- VOLUMEN DE AUDIOS ---
+VOL_SLASH = 0.5
+VOL_EXPLOSION = 0.8
